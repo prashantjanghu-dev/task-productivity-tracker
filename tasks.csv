@@ -1,0 +1,91 @@
+id,title,description,category,priority,status,created_date,due_date,completed_date,estimated_minutes,actual_minutes
+1,Repair bicycle,Sample personal task,Personal,High,Completed,2026-09-17,2026-09-22,2026-09-23,45,55
+2,Prepare weekly report,Sample work task,Work,Medium,Completed,2026-09-25,2026-09-29,2026-10-01,45,48
+3,Revise statistics notes,Sample study task,Study,Medium,Completed,2026-10-19,2026-10-20,2026-10-20,30,23
+4,Solve practice quiz,Sample study task,Study,Low,Completed,2026-10-29,2026-11-04,2026-10-30,60,46
+5,Solve practice quiz,Sample study task,Study,Medium,Completed,2026-12-03,2026-12-13,2026-12-07,90,142
+6,Review budget,Sample finance task,Finance,Medium,Completed,2026-09-26,2026-10-03,2026-09-28,60,79
+7,Call family,Sample personal task,Personal,Medium,Completed,2026-09-23,2026-10-03,2026-09-25,30,38
+8,Write lab report,Sample study task,Study,Low,Completed,2026-10-25,2026-10-26,2026-10-27,45,69
+9,File receipts,Sample finance task,Finance,Medium,Completed,2026-10-24,2026-10-28,2026-10-26,180,195
+10,Clean the desk,Sample personal task,Personal,Medium,Completed,2026-10-30,2026-11-03,2026-10-30,30,37
+11,Read Python chapter,Sample study task,Study,Medium,Completed,2026-10-16,2026-10-25,2026-10-19,15,19
+12,Team stand-up notes,Sample work task,Work,High,Pending,2026-11-08,2026-11-11,,180,
+13,Write lab report,Sample study task,Study,High,Completed,2026-09-27,2026-10-02,2026-09-30,45,46
+14,Renew library card,Sample other task,Other,High,Completed,2026-10-23,2026-10-27,2026-10-26,15,20
+15,Yoga session,Sample health task,Health,High,Completed,2026-09-30,2026-10-08,2026-10-01,30,40
+16,Plan sprint backlog,Sample work task,Work,Medium,Completed,2026-10-23,2026-10-30,2026-10-23,90,80
+17,Prepare weekly report,Sample work task,Work,High,In Progress,2026-12-03,2026-12-04,,45,
+18,Plan sprint backlog,Sample work task,Work,Medium,Completed,2026-11-15,2026-11-19,2026-11-18,30,23
+19,Repair bicycle,Sample personal task,Personal,Medium,Completed,2026-10-29,2026-11-05,2026-11-03,120,90
+20,Meal prep,Sample health task,Health,High,Completed,2026-09-27,2026-10-01,2026-09-28,45,66
+21,Prepare weekly report,Sample work task,Work,Medium,Pending,2026-11-23,2026-11-25,,15,
+22,File receipts,Sample finance task,Finance,Medium,In Progress,2026-10-05,2026-10-12,,180,
+23,Plan sprint backlog,Sample work task,Work,High,Completed,2026-11-02,2026-11-07,2026-11-04,180,219
+24,Watch lecture,Sample study task,Study,Medium,Completed,2026-10-24,2026-10-25,2026-10-27,15,17
+25,Update expense sheet,Sample finance task,Finance,Medium,Completed,2026-09-22,2026-10-02,2026-09-28,20,24
+26,Finish assignment,Sample study task,Study,High,Completed,2026-10-17,2026-10-21,2026-10-22,90,138
+27,Update resume,Sample other task,Other,High,Completed,2026-09-15,2026-09-23,2026-09-16,20,15
+28,Team stand-up notes,Sample work task,Work,Low,Completed,2026-10-20,2026-10-23,2026-10-20,180,174
+29,Repair bicycle,Sample personal task,Personal,Low,Completed,2026-10-01,2026-10-06,2026-10-02,20,25
+30,Draft proposal,Sample work task,Work,High,Completed,2026-11-15,2026-11-20,2026-11-16,15,12
+31,Solve practice quiz,Sample study task,Study,High,Completed,2026-11-07,2026-11-16,2026-11-11,15,18
+32,Prepare weekly report,Sample work task,Work,Medium,In Progress,2026-09-30,2026-10-01,,60,
+33,Update project plan,Sample work task,Work,Low,In Progress,2026-09-27,2026-10-03,,120,
+34,Fix reported bug,Sample work task,Work,High,Completed,2026-10-06,2026-10-13,2026-10-08,15,20
+35,Plan sprint backlog,Sample work task,Work,Low,Completed,2026-10-04,2026-10-06,2026-10-12,120,116
+36,Meal prep,Sample health task,Health,Medium,Completed,2026-10-13,2026-10-17,2026-10-23,15,14
+37,Clean the desk,Sample personal task,Personal,Low,Pending,2026-11-04,2026-11-13,,90,
+38,Grocery shopping,Sample personal task,Personal,Medium,Completed,2026-10-17,2026-10-18,2026-10-19,20,23
+39,Finish assignment,Sample study task,Study,High,Completed,2026-11-26,2026-11-30,2026-12-02,60,78
+40,Read Python chapter,Sample study task,Study,Medium,Completed,2026-09-22,2026-09-28,2026-09-24,90,96
+41,Solve practice quiz,Sample study task,Study,High,Pending,2026-10-21,2026-10-30,,30,
+42,Pay electricity bill,Sample finance task,Finance,Medium,Completed,2026-12-01,2026-12-11,2026-12-02,60,74
+43,Write lab report,Sample study task,Study,Medium,Completed,2026-11-09,2026-11-17,2026-11-09,45,57
+44,Practice Pandas exercises,Sample study task,Study,Low,Completed,2026-10-14,2026-10-19,2026-10-15,45,65
+45,Draft proposal,Sample work task,Work,Medium,Completed,2026-11-06,2026-11-16,2026-11-09,45,62
+46,Plan sprint backlog,Sample work task,Work,Low,Completed,2026-11-07,2026-11-11,2026-11-09,30,39
+47,Plan weekend trip,Sample other task,Other,Medium,Pending,2026-11-29,2026-12-05,,180,
+48,Review budget,Sample finance task,Finance,Low,Completed,2026-11-13,2026-11-21,2026-11-16,60,56
+49,Reply to client emails,Sample work task,Work,Medium,Completed,2026-10-20,2026-10-24,2026-10-21,60,80
+50,Code review,Sample work task,Work,Medium,Completed,2026-11-05,2026-11-11,2026-11-07,180,129
+51,Review budget,Sample finance task,Finance,High,Completed,2026-11-26,2026-12-03,2026-11-28,180,213
+52,Meal prep,Sample health task,Health,High,Pending,2026-11-30,2026-12-04,,180,
+53,Organise photos,Sample personal task,Personal,Low,Completed,2026-11-04,2026-11-07,2026-11-09,180,195
+54,Update expense sheet,Sample finance task,Finance,Medium,Completed,2026-10-07,2026-10-08,2026-10-09,60,57
+55,Renew library card,Sample other task,Other,Medium,Pending,2026-11-06,2026-11-11,,20,
+56,Clean the desk,Sample personal task,Personal,High,Completed,2026-09-19,2026-09-20,2026-09-21,45,50
+57,Update project plan,Sample work task,Work,Low,In Progress,2026-10-31,2026-11-03,,20,
+58,Code review,Sample work task,Work,Medium,Completed,2026-10-23,2026-11-02,2026-10-28,120,95
+59,Meal prep,Sample health task,Health,Medium,In Progress,2026-11-29,2026-12-01,,15,
+60,Grocery shopping,Sample personal task,Personal,High,Completed,2026-09-15,2026-09-22,2026-09-23,180,196
+61,Yoga session,Sample health task,Health,Medium,Completed,2026-10-18,2026-10-28,2026-10-27,180,140
+62,File receipts,Sample finance task,Finance,Medium,Completed,2026-10-15,2026-10-23,2026-10-16,120,170
+63,Practice Pandas exercises,Sample study task,Study,Medium,Completed,2026-11-29,2026-12-04,2026-12-07,15,19
+64,Solve practice quiz,Sample study task,Study,High,Completed,2026-09-16,2026-09-18,2026-09-21,60,71
+65,Revise statistics notes,Sample study task,Study,Medium,Completed,2026-11-23,2026-11-29,2026-11-24,90,88
+66,Doctor appointment,Sample health task,Health,Medium,Pending,2026-10-07,2026-10-11,,45,
+67,Revise statistics notes,Sample study task,Study,High,Completed,2026-10-20,2026-10-22,2026-10-20,45,42
+68,Plan weekend trip,Sample other task,Other,Medium,Completed,2026-11-23,2026-11-28,2026-11-23,30,33
+69,Read Python chapter,Sample study task,Study,High,Completed,2026-09-20,2026-09-25,2026-09-21,180,217
+70,Write lab report,Sample study task,Study,Medium,Completed,2026-10-15,2026-10-17,2026-10-22,120,182
+71,Read Python chapter,Sample study task,Study,Medium,Pending,2026-11-28,2026-12-05,,60,
+72,Update resume,Sample other task,Other,Medium,Completed,2026-10-10,2026-10-14,2026-10-14,60,64
+73,Repair bicycle,Sample personal task,Personal,High,Completed,2026-11-13,2026-11-18,2026-11-16,15,21
+74,Team stand-up notes,Sample work task,Work,Medium,Completed,2026-09-28,2026-10-07,2026-09-28,45,43
+75,Doctor appointment,Sample health task,Health,High,Pending,2026-11-25,2026-11-30,,180,
+76,Finish assignment,Sample study task,Study,Medium,Completed,2026-11-16,2026-11-24,2026-11-20,20,18
+77,Repair bicycle,Sample personal task,Personal,Low,Pending,2026-11-26,2026-12-06,,15,
+78,Gym session,Sample health task,Health,Low,Pending,2026-10-06,2026-10-14,,180,
+79,Doctor appointment,Sample health task,Health,Medium,Pending,2026-09-25,2026-10-03,,90,
+80,Watch lecture,Sample study task,Study,Low,Completed,2026-11-16,2026-11-21,2026-11-16,120,96
+81,Gym session,Sample health task,Health,Medium,Completed,2026-11-18,2026-11-19,2026-11-20,180,169
+82,Code review,Sample work task,Work,High,Completed,2026-10-20,2026-10-28,2026-10-22,180,262
+83,Team stand-up notes,Sample work task,Work,Low,Completed,2026-09-29,2026-10-02,2026-10-01,180,284
+84,Update project plan,Sample work task,Work,High,Pending,2026-11-23,2026-11-26,,120,
+85,Doctor appointment,Sample health task,Health,Low,Pending,2026-11-06,2026-11-12,,60,
+86,Grocery shopping,Sample personal task,Personal,Medium,Completed,2026-11-15,2026-11-18,2026-11-22,180,266
+87,Plan weekend trip,Sample other task,Other,High,Completed,2026-10-14,2026-10-24,2026-10-20,120,171
+88,Watch lecture,Sample study task,Study,High,Completed,2026-10-03,2026-10-11,2026-10-05,15,10
+89,Team stand-up notes,Sample work task,Work,Low,Completed,2026-10-03,2026-10-05,2026-10-08,180,263
+90,File receipts,Sample finance task,Finance,Medium,Completed,2026-11-21,2026-11-28,2026-11-25,90,143

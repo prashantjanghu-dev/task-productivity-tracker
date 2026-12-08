@@ -1,0 +1,67 @@
+Demo date: 2026-12-07 | loaded 90 tasks from a temporary copy
+
+### ADD (valid) - priority auto-suggested from due date
+[OK]    add 'Submit project report' due 2026-12-08
+  ID  Title                            Category  Priority Status      Due         Flag
+--------------------------------------------------------------------------------------
+  91  Submit project report            Study     High     Pending     2026-12-08  
+(1 task)
+
+### ADD (invalid inputs are rejected, data unchanged)
+[ERROR] empty title
+        -> ValidationError: Title cannot be empty.
+[ERROR] bad category 'Gaming'
+        -> ValidationError: Invalid category 'Gaming'. Choose from: Work, Study, Personal, Health, Finance, Other.
+[ERROR] impossible date 2026-02-30
+        -> ValidationError: Invalid due date '2026-02-30'. Use YYYY-MM-DD (a real calendar date).
+[ERROR] due before created
+        -> ValidationError: Due date 2026-12-01 cannot be before created date 2026-12-07.
+[ERROR] estimate 'abc'
+        -> ValidationError: Estimated minutes must be a whole number, got 'abc'.
+[ERROR] estimate 0 (below boundary)
+        -> ValidationError: Estimated minutes must be between 1 and 1440.
+[ERROR] estimate 1441 (above boundary)
+        -> ValidationError: Estimated minutes must be between 1 and 1440.
+Task count still 91 (expected 91)
+
+### SEARCH
+  ID  Title                            Category  Priority Status      Due         Flag
+--------------------------------------------------------------------------------------
+  21  Prepare weekly report            Work      Medium   Pending     2026-11-25  OVERDUE
+  91  Submit project report            Study     High     Pending     2026-12-08  
+(2 tasks)
+
+### UPDATE
+[OK]    set status In Progress
+[ERROR] update with bad priority 'Urgent'
+        -> ValidationError: Invalid priority 'Urgent'. Choose from: High, Medium, Low.
+[ERROR] update unknown task 9999
+        -> TaskNotFoundError: No task with ID 9999.
+  ID  Title                            Category  Priority Status      Due         Flag
+--------------------------------------------------------------------------------------
+  91  Submit project report            Study     High     In Progress 2026-12-08  
+(1 task)
+
+### COMPLETE
+[OK]    complete with 80 actual minutes
+status=Completed, completed_date=2026-12-07, actual=80 min
+
+### DELETE
+[OK]    delete task
+[ERROR] delete same task again
+        -> TaskNotFoundError: No task with ID 91.
+[ERROR] delete with ID 'abc'
+        -> ValidationError: Task ID must be a whole number, got 'abc'.
+
+### DISPLAY (top 5 by priority, overdue flagged)
+  ID  Title                            Category  Priority Status      Due         Flag
+--------------------------------------------------------------------------------------
+  41  Solve practice quiz              Study     High     Pending     2026-10-30  OVERDUE
+  12  Team stand-up notes              Work      High     Pending     2026-11-11  OVERDUE
+  84  Update project plan              Work      High     Pending     2026-11-26  OVERDUE
+  75  Doctor appointment               Health    High     Pending     2026-11-30  OVERDUE
+  52  Meal prep                        Health    High     Pending     2026-12-04  OVERDUE
+(5 tasks)
+
+### PERSISTENCE - reload from CSV
+Reloaded 90 tasks (expected 90 after add + delete)

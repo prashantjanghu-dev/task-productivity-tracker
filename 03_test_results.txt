@@ -1,0 +1,45 @@
+test_category_table (test_analysis.TestAnalysis.test_category_table) ... ok
+test_insights_and_charts (test_analysis.TestAnalysis.test_insights_and_charts) ... ok
+test_known_metrics (test_analysis.TestAnalysis.test_known_metrics) ... ok
+test_single_task_dataset_does_not_crash (test_analysis.TestAnalysis.test_single_task_dataset_does_not_crash) ... ok
+test_add_assigns_incrementing_ids (test_manager.TestManager.test_add_assigns_incrementing_ids) ... ok
+test_add_persists_to_csv (test_manager.TestManager.test_add_persists_to_csv) ... ok
+test_complete_sets_date_and_reopen_clears (test_manager.TestManager.test_complete_sets_date_and_reopen_clears) ... ok
+test_completed_before_created_rejected (test_manager.TestManager.test_completed_before_created_rejected) ... ok
+test_delete_and_missing (test_manager.TestManager.test_delete_and_missing) ... ok
+test_empty_table (test_manager.TestManager.test_empty_table) ... ok
+test_ids_not_reused_after_delete_of_non_last (test_manager.TestManager.test_ids_not_reused_after_delete_of_non_last) ... ok
+test_invalid_add_leaves_no_task (test_manager.TestManager.test_invalid_add_leaves_no_task) ... ok
+test_priority_rules (test_manager.TestManager.test_priority_rules) ... ok
+test_search_filters (test_manager.TestManager.test_search_filters) ... ok
+test_sort_and_overdue (test_manager.TestManager.test_sort_and_overdue) ... ok
+test_unknown_field_rejected (test_manager.TestManager.test_unknown_field_rejected) ... ok
+test_update_all_or_nothing (test_manager.TestManager.test_update_all_or_nothing) ... ok
+test_corrupted_rows_skipped (test_storage.TestStorage.test_corrupted_rows_skipped) ... Skipped bad row at line 3: invalid literal for int() with base 10: 'notanumber'
+Skipped bad row at line 4: duplicate id
+ok
+test_empty_file_gives_empty_list (test_storage.TestStorage.test_empty_file_gives_empty_list) ... ok
+test_json_export (test_storage.TestStorage.test_json_export) ... ok
+test_missing_columns_raises (test_storage.TestStorage.test_missing_columns_raises) ... ok
+test_missing_file_gives_empty_list (test_storage.TestStorage.test_missing_file_gives_empty_list) ... ok
+test_special_characters_round_trip (test_storage.TestStorage.test_special_characters_round_trip) ... ok
+test_unwritable_path_raises (test_storage.TestStorage.test_unwritable_path_raises) ... ok
+test_bad_choices (test_validation.TestValidation.test_bad_choices) ... ok
+test_bad_dates (test_validation.TestValidation.test_bad_dates) ... ok
+test_bad_minutes (test_validation.TestValidation.test_bad_minutes) ... ok
+test_bad_task_id (test_validation.TestValidation.test_bad_task_id) ... ok
+test_blank_optional_values (test_validation.TestValidation.test_blank_optional_values) ... ok
+test_category_case_insensitive (test_validation.TestValidation.test_category_case_insensitive) ... ok
+test_due_date_boundary (test_validation.TestValidation.test_due_date_boundary) ... ok
+test_empty_and_whitespace_title (test_validation.TestValidation.test_empty_and_whitespace_title) ... ok
+test_leap_day_valid (test_validation.TestValidation.test_leap_day_valid) ... ok
+test_minutes_boundary (test_validation.TestValidation.test_minutes_boundary) ... ok
+test_required_date_missing (test_validation.TestValidation.test_required_date_missing) ... ok
+test_title_length_boundary (test_validation.TestValidation.test_title_length_boundary) ... ok
+test_valid_date (test_validation.TestValidation.test_valid_date) ... ok
+test_valid_title_is_trimmed (test_validation.TestValidation.test_valid_title_is_trimmed) ... ok
+
+----------------------------------------------------------------------
+Ran 38 tests in 0.533s
+
+OK

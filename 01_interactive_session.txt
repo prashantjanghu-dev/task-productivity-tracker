@@ -1,0 +1,168 @@
+Loaded 90 task(s) from session.csv
+
+==================== TASK & PRODUCTIVITY TRACKER ====================
+ 1) Add task            5) Mark task complete
+ 2) View tasks          6) Delete task
+ 3) Search / filter     7) Productivity report
+ 4) Update task         8) Generate charts
+ 9) Export to JSON      0) Save & exit
+======================================================================
+Choose an option: Title: Category (Work/Study/Personal/Health/Finance/Other) [Other]:   [!] Invalid category 'Gaming'. Choose from: Work, Study, Personal, Health, Finance, Other.
+Category (Work/Study/Personal/Health/Finance/Other) [Other]: Due date YYYY-MM-DD (optional):   [!] Invalid date '2026-02-30'. Use YYYY-MM-DD (a real calendar date).
+Due date YYYY-MM-DD (optional): Priority (High/Medium/Low) [Medium suggested]:   [!] Invalid priority 'Urgent'. Choose from: High, Medium, Low.
+Priority (High/Medium/Low) [Medium suggested]: Estimated minutes (optional):   [!] Estimated minutes must be a whole number, got 'abc'.
+Estimated minutes (optional): Description (optional):   Added task #91: Prepare viva slides
+
+==================== TASK & PRODUCTIVITY TRACKER ====================
+ 1) Add task            5) Mark task complete
+ 2) View tasks          6) Delete task
+ 3) Search / filter     7) Productivity report
+ 4) Update task         8) Generate charts
+ 9) Export to JSON      0) Save & exit
+======================================================================
+Choose an option: Keyword (blank = any): Category (blank = any): Priority (blank = any): Status (blank = any):   ID  Title                            Category  Priority Status      Due         Flag
+--------------------------------------------------------------------------------------
+  91  Prepare viva slides              Study     Low      Pending     2026-12-09  
+(1 task)
+
+==================== TASK & PRODUCTIVITY TRACKER ====================
+ 1) Add task            5) Mark task complete
+ 2) View tasks          6) Delete task
+ 3) Search / filter     7) Productivity report
+ 4) Update task         8) Generate charts
+ 9) Export to JSON      0) Save & exit
+======================================================================
+Choose an option: Task ID: Press Enter to keep the current value.
+title [Prepare viva slides]: category [Study]: priority [Low]: status [Pending]: due_date [2026-12-09]: estimated_minutes [120]:   [!] Update failed: Due date 2026-12-01 cannot be before created date 2026-12-07.
+
+==================== TASK & PRODUCTIVITY TRACKER ====================
+ 1) Add task            5) Mark task complete
+ 2) View tasks          6) Delete task
+ 3) Search / filter     7) Productivity report
+ 4) Update task         8) Generate charts
+ 9) Export to JSON      0) Save & exit
+======================================================================
+Choose an option: Task ID: Press Enter to keep the current value.
+title [Prepare viva slides]: category [Study]: priority [Low]: status [Pending]: due_date [2026-12-09]: estimated_minutes [120]:   Updated task #91.
+
+==================== TASK & PRODUCTIVITY TRACKER ====================
+ 1) Add task            5) Mark task complete
+ 2) View tasks          6) Delete task
+ 3) Search / filter     7) Productivity report
+ 4) Update task         8) Generate charts
+ 9) Export to JSON      0) Save & exit
+======================================================================
+Choose an option: Task ID: Actual minutes spent (optional):   [!] Actual minutes must be a whole number, got 'abc'.
+Actual minutes spent (optional):   Task #91 marked Completed on 2026-12-07.
+
+==================== TASK & PRODUCTIVITY TRACKER ====================
+ 1) Add task            5) Mark task complete
+ 2) View tasks          6) Delete task
+ 3) Search / filter     7) Productivity report
+ 4) Update task         8) Generate charts
+ 9) Export to JSON      0) Save & exit
+======================================================================
+Choose an option: Task ID: Delete 'Prepare final viva slides'? (y/N):   Cancelled.
+
+==================== TASK & PRODUCTIVITY TRACKER ====================
+ 1) Add task            5) Mark task complete
+ 2) View tasks          6) Delete task
+ 3) Search / filter     7) Productivity report
+ 4) Update task         8) Generate charts
+ 9) Export to JSON      0) Save & exit
+======================================================================
+Choose an option: Task ID: Delete 'Review budget'? (y/N):   Cancelled.
+
+==================== TASK & PRODUCTIVITY TRACKER ====================
+ 1) Add task            5) Mark task complete
+ 2) View tasks          6) Delete task
+ 3) Search / filter     7) Productivity report
+ 4) Update task         8) Generate charts
+ 9) Export to JSON      0) Save & exit
+======================================================================
+Choose an option: Task ID:   [!] No task with ID 999.
+
+==================== TASK & PRODUCTIVITY TRACKER ====================
+ 1) Add task            5) Mark task complete
+ 2) View tasks          6) Delete task
+ 3) Search / filter     7) Productivity report
+ 4) Update task         8) Generate charts
+ 9) Export to JSON      0) Save & exit
+======================================================================
+Choose an option:   saved outputs/charts/01_weekly_trend.png
+  saved outputs/charts/02_category_status.png
+  saved outputs/charts/03_priority_completion.png
+  saved outputs/charts/04_weekday_productivity.png
+  saved outputs/charts/05_estimate_vs_actual.png
+
+==================== TASK & PRODUCTIVITY TRACKER ====================
+ 1) Add task            5) Mark task complete
+ 2) View tasks          6) Delete task
+ 3) Search / filter     7) Productivity report
+ 4) Update task         8) Generate charts
+ 9) Export to JSON      0) Save & exit
+======================================================================
+Choose an option:   [!] Invalid menu choice. Enter a number from 0 to 9.
+
+==================== TASK & PRODUCTIVITY TRACKER ====================
+ 1) Add task            5) Mark task complete
+ 2) View tasks          6) Delete task
+ 3) Search / filter     7) Productivity report
+ 4) Update task         8) Generate charts
+ 9) Export to JSON      0) Save & exit
+======================================================================
+Choose an option: ============================================================
+PRODUCTIVITY SUMMARY
+============================================================
+Total tasks            : 91
+Completed              : 70 (76.9%)
+In progress / Pending  : 6 / 15
+Overdue open tasks     : 21
+On-time completion rate: 72.9%
+Avg days to complete   : 2.97
+Total time logged      : 6335 min (105.6 h)
+Productivity score     : 75.7 / 100
+
+By category:
+          total  completed  avg_actual_min  avg_days  completion_rate
+category                                                             
+Work         24         17           114.6       2.6             70.8
+Study        25         23            71.6       2.7             92.0
+Personal     13         11            90.5       3.7             84.6
+Health       12          5            85.8       4.6             41.7
+Finance      10          9           112.3       2.6             90.0
+Other         7          5            60.6       2.8             71.4
+
+By priority:
+          total  completed  avg_days  completion_rate
+priority                                             
+High         29         23       2.9             79.3
+Medium       44         35       3.2             79.5
+Low          18         12       2.5             66.7
+
+Completions by weekday:
+completed_date
+Monday       25
+Tuesday       9
+Wednesday    13
+Thursday     10
+Friday       10
+Saturday      2
+Sunday        1
+
+INSIGHTS
+  1. Best category: Study (92.0% completed); weakest: Health (41.7%).
+  2. Most productive weekday: Monday (25 completions); only 3 completions happened on weekends.
+  3. High-priority tasks finish in 2.9 days on average versus 2.5 days for Low priority.
+  4. Actual time is 1.14x the estimate on average: you tend to under-estimate effort.
+  5. 72.9% of completed tasks met their due date; 21 open task(s) are currently overdue.
+  6. Weekly completions are falling (6.2/week in the first half vs 4.7/week in the second).
+
+==================== TASK & PRODUCTIVITY TRACKER ====================
+ 1) Add task            5) Mark task complete
+ 2) View tasks          6) Delete task
+ 3) Search / filter     7) Productivity report
+ 4) Update task         8) Generate charts
+ 9) Export to JSON      0) Save & exit
+======================================================================
+Choose an option: Data saved. Goodbye!

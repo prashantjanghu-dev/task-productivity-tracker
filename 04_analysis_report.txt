@@ -1,0 +1,53 @@
+============================================================
+PRODUCTIVITY SUMMARY
+============================================================
+Total tasks            : 90
+Completed              : 69 (76.7%)
+In progress / Pending  : 6 / 15
+Overdue open tasks     : 21
+On-time completion rate: 72.5%
+Avg days to complete   : 3.01
+Total time logged      : 6245 min (104.1 h)
+Productivity score     : 75.4 / 100
+
+By category:
+          total  completed  avg_actual_min  avg_days  completion_rate
+category                                                             
+Work         24         17           114.6       2.6             70.8
+Study        24         22            70.8       2.9             91.7
+Personal     13         11            90.5       3.7             84.6
+Health       12          5            85.8       4.6             41.7
+Finance      10          9           112.3       2.6             90.0
+Other         7          5            60.6       2.8             71.4
+
+By priority:
+          total  completed  avg_days  completion_rate
+priority                                             
+High         28         22       3.0             78.6
+Medium       44         35       3.2             79.5
+Low          18         12       2.5             66.7
+
+Completions by weekday:
+completed_date
+Monday       24
+Tuesday       9
+Wednesday    13
+Thursday     10
+Friday       10
+Saturday      2
+Sunday        1
+
+INSIGHTS
+  1. Best category: Study (91.7% completed); weakest: Health (41.7%).
+  2. Most productive weekday: Monday (24 completions); only 3 completions happened on weekends.
+  3. High-priority tasks finish in 3.0 days on average versus 2.5 days for Low priority.
+  4. Actual time is 1.15x the estimate on average: you tend to under-estimate effort.
+  5. 72.5% of completed tasks met their due date; 21 open task(s) are currently overdue.
+  6. Weekly completions are falling (6.2/week in the first half vs 4.6/week in the second).
+
+Charts saved:
+  - 01_weekly_trend.png
+  - 02_category_status.png
+  - 03_priority_completion.png
+  - 04_weekday_productivity.png
+  - 05_estimate_vs_actual.png
