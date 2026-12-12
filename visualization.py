@@ -1,4 +1,4 @@
-"""Matplotlib charts (saved as PNG; headless-safe)."""
+"""Matplotlib charts."""
 from pathlib import Path
 
 import matplotlib
