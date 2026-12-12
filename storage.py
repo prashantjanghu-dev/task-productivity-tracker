@@ -1,4 +1,4 @@
-"""CSV (primary) and JSON (export) persistence with safe, atomic writes."""
+
 import csv
 import json
 import logging
