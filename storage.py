@@ -15,7 +15,7 @@ log = logging.getLogger(__name__)
 class TaskStorage:
     def __init__(self, path):
         self.path = Path(path)
-        self.skipped_rows = 0  # corrupted rows ignored on last load
+        self.skipped_rows = 0  
 
     def load(self) -> list:
         """Load all tasks. A missing file yields an empty list; bad rows are skipped."""
