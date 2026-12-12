@@ -8,7 +8,7 @@ WEEKDAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", 
 
 
 def load_dataframe(csv_path, today: str) -> pd.DataFrame:
-    """Read the CSV and derive analysis columns."""
+    
     try:
         df = pd.read_csv(csv_path, dtype=str, keep_default_na=False)
     except (OSError, pd.errors.ParserError) as exc:
@@ -30,7 +30,7 @@ def _rate(num, den):
 
 
 def summarize(df: pd.DataFrame) -> dict:
-    """Return headline metrics and tables used by the report and charts."""
+    
     total = len(df)
     done = int(df["is_completed"].sum())
     on_time_known = df["on_time"].dropna()
@@ -57,7 +57,7 @@ def summarize(df: pd.DataFrame) -> dict:
     by_pri["completion_rate"] = (100 * by_pri["completed"] / by_pri["total"]).round(1)
     by_pri = by_pri.round(1)
 
-    # weekly trend: tasks created vs completed per week (week starts Monday)
+    
     created_w = df["created_date"].dt.to_period("W").dt.start_time.value_counts()
     done_w = df.loc[df["is_completed"], "completed_date"].dt.to_period("W").dt.start_time.value_counts()
     weekly = pd.DataFrame({"created": created_w, "completed": done_w}).fillna(0).astype(int).sort_index()
@@ -79,7 +79,6 @@ def summarize(df: pd.DataFrame) -> dict:
 
 
 def generate_insights(s: dict) -> list:
-    """Turn the metrics into plain-English insights."""
     out = []
     cat = s["by_category"].dropna(subset=["completion_rate"])
     if len(cat):
