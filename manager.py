@@ -23,10 +23,10 @@ def suggest_priority(due_date: str, today: str = None) -> str:
 class TaskManager:
     def __init__(self, storage: TaskStorage, today: str = None):
         self.storage = storage
-        self.today = today or v.today_str()  # injectable for reproducible demos/tests
+        self.today = today or v.today_str()  
         self.tasks = storage.load()
 
-    # ---------- helpers ----------
+    
     def _next_id(self) -> int:
         return max((t.id for t in self.tasks), default=0) + 1
 
@@ -40,7 +40,7 @@ class TaskManager:
     def save(self) -> None:
         self.storage.save(self.tasks)
 
-    # ---------- create ----------
+    
     def add_task(self, title, category="Other", priority=None, due_date="",
                  description="", estimated_minutes="", created_date=None) -> Task:
         created = v.validate_date(created_date or self.today, allow_empty=False, label="created date")
@@ -63,7 +63,7 @@ class TaskManager:
         self.save()
         return task
 
-    # ---------- update ----------
+    
     def update_task(self, task_id, **changes) -> Task:
         task = self.get(task_id)
         allowed = {"title", "description", "category", "priority", "status", "due_date",
@@ -71,7 +71,7 @@ class TaskManager:
         unknown = set(changes) - allowed
         if unknown:
             raise ValidationError(f"Cannot update field(s): {sorted(unknown)}")
-        # validate everything first, apply only if all pass (all-or-nothing)
+        
         clean = {}
         rules = {
             "title": v.validate_title, "description": v.validate_description,
@@ -103,14 +103,14 @@ class TaskManager:
             changes["completed_date"] = completed_date
         return self.update_task(task_id, **changes)
 
-    # ---------- delete ----------
+    
     def delete_task(self, task_id) -> Task:
         task = self.get(task_id)
         self.tasks.remove(task)
         self.save()
         return task
 
-    # ---------- search / display ----------
+    
     def search(self, keyword="", category=None, priority=None, status=None) -> list:
         keyword = (keyword or "").strip().lower()
         cat = v.validate_category(category) if category else None
