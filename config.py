@@ -16,7 +16,6 @@ MINUTES_MIN = 1
 MINUTES_MAX = 1440  # one day
 
 # Priority rule (used when the user does not choose a priority):
-#   due within 1 day  -> High, within 3 days -> Medium, otherwise Low
 PRIORITY_RULES = [(1, "High"), (3, "Medium")]
 DEFAULT_PRIORITY = "Low"
 PRIORITY_WEIGHT = {"High": 3, "Medium": 2, "Low": 1}
