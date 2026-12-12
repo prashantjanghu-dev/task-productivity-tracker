@@ -1,4 +1,4 @@
-"""Render a text trace as a terminal-style PNG 'screenshot' (for the submission)."""
+
 import sys
 from pathlib import Path
 
